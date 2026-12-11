@@ -42,8 +42,8 @@ No campo de resposta da Iterasys, informe os dois links completos em linhas sepa
 | E4 | Implementação | Concluída |
 | E5 | Execução, validação e revisão do código | Execução inicial e revisão local concluídas, com falha de negócio registrada no item 4.4 |
 | E6 | Documentação e gravação do vídeo | Concluída |
-| E7 | Publicação no GitHub | Em andamento |
-| E8 | Revisão final e conferência dos links | Em andamento |
+| E7 | Publicação no GitHub | Concluída |
+| E8 | Revisão final e conferência dos links | Concluída. Aguardando revisão final da aluna antes da entrega na Iterasys |
 
 ## E2 — Arquivos consultados e reaproveitamento
 
@@ -83,3 +83,18 @@ A revisão local confirmou a sintaxe dos dois arquivos JavaScript, a reinstalaç
 O vídeo mostra o código dos testes e a saída da execução real de `npm ci` e `npm test`, em velocidade normal. A API retornou HTTP 200 em todas as requisições. As validações de 4.1, 4.2 e 4.3 passaram. Em 4.4, o Bichento retornou `available` quando o teste esperava `sold`. O item 4.5 foi executado e confirmou a ordem `9`, com `placed` e `complete: false`. O Playwright registrou um cenário reprovado e retornou código `1`.
 
 O comportamento observado na execução gravada também ocorreu na primeira rodada deste projeto e no Projeto de Conclusão 3 com Postman. [Resultados no Postman](https://github.com/flaviacarvalho/ProjetoConclusao3QA148#resultados)
+
+## E7 — Publicação no GitHub
+
+O repositório `flaviacarvalho/ProjetoConclusao4QA148` é público. A branch `main` contém os arquivos do projeto, a página `video.html` e o MP4. O vídeo tem 1min18s e está disponível pelo GitHub Pages. O README inclui o link para o player. [Repositório](https://github.com/flaviacarvalho/ProjetoConclusao4QA148) · [Vídeo](https://flaviacarvalho.github.io/ProjetoConclusao4QA148/video.html)
+
+## E8 — Revisão final
+
+- O ZIP público foi baixado sem autenticação e conferido. Contém o código, a configuração, o manifesto de dependências, o lockfile, os documentos e os dois arquivos do vídeo. A cópia baixada instalou com `npm ci` e apresentou um cenário em `npm test -- --list`.
+- O player e o MP4 responderam com HTTP 200 sem autenticação. O MP4 público é idêntico ao local e foi decodificado integralmente. O vídeo e o README registram o mesmo resultado para os itens 4.1 a 4.5.
+- O código aprovado foi preservado. Os projetos anteriores foram consultados somente para leitura.
+
+### Links para a Iterasys
+
+- Vídeo — [https://flaviacarvalho.github.io/ProjetoConclusao4QA148/video.html](https://flaviacarvalho.github.io/ProjetoConclusao4QA148/video.html)
+- Projeto no GitHub — [https://github.com/flaviacarvalho/ProjetoConclusao4QA148](https://github.com/flaviacarvalho/ProjetoConclusao4QA148)
